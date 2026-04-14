@@ -1,1 +1,2 @@
-# Progra3tarea2
+Jorge Adrián Castillo Alache
+Isaac David Pasache Arroyo
